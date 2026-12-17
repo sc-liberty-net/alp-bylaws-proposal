@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.impeccable/
+.DS_Store
+Thumbs.db
+.claude/

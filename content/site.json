@@ -1,0 +1,126 @@
+{
+  "name": "ALP Bylaws Proposal",
+  "base_url": "https://sc-liberty-net.github.io/alp-bylaws-proposal/",
+  "base_path": "/alp-bylaws-proposal/",
+  "official_url": "",
+  "official_host": "",
+  "donate_url": "",
+  "email": "",
+  "disclaimer": "",
+  "address": "",
+  "social": [],
+  "nav_order": ["design", "text"],
+  "route_order": ["home", "design", "text"],
+  "pages": [
+    {
+      "id": "home", "slug": "", "file": "index.html",
+      "label": "Home", "route": "Home", "nav": "Home",
+      "title": "A Constitution For The Party",
+      "summary": "The proposal in brief: four bodies, each held to written powers, checking one another."
+    },
+    {
+      "id": "design", "slug": "design/", "file": "design.html", "inline_toc": true,
+      "label": "The Design", "route": "The Design", "nav": "The Design",
+      "title": "The Design, Article By Article",
+      "summary": "Each article of the draft in plain words: who holds what power, and what checks it."
+    },
+    {
+      "id": "text", "slug": "text/", "file": "text.html", "inline_toc": true,
+      "label": "The Full Draft", "route": "Full Draft", "nav": "The Full Draft",
+      "title": "Constitutional Draft 0.2",
+      "summary": "The complete draft text, section by section, marked to show what it carries over, changes or still leaves open."
+    },
+    {
+      "id": "notfound", "slug": "", "file": "404.html",
+      "label": "Page Not Found", "route": "Not Found", "nav": "Not Found",
+      "title": "Page Not Found",
+      "summary": "That page is not on the route."
+    }
+  ],
+  "external": {
+    "bylaws-2026": {
+      "title": "Today's LP Bylaws & Convention Rules",
+      "url": "https://lp.org/wp-content/uploads/2026-Indexed-LP-Bylaws-and-Convention-Rules-w-2026-JC-Rules-1.pdf",
+      "meta": "PDF on lp.org, opens in a new tab",
+      "summary": "The Libertarian Party's Bylaws and Convention Rules as adopted in May 2026: the text this draft is measured against."
+    },
+    "alp-redux": {
+      "title": "ALP Redux",
+      "url": "https://sc-liberty-net.github.io/alp-redux/",
+      "meta": "Redesign concept, opens in a new tab",
+      "summary": "The unofficial redesign concept for americanlibertyparty.com whose look this site borrows."
+    },
+    "ronr": {
+      "title": "Robert's Rules Of Order",
+      "url": "https://robertsrules.com/",
+      "meta": "robertsrules.com, opens in a new tab",
+      "summary": "Robert's Rules of Order, Newly Revised: the parliamentary authority the Party uses today and under this draft."
+    }
+  },
+  "glossary": {
+    "bylaws": {
+      "term": "Bylaws",
+      "def": "A party's internal rulebook: who governs it, how officers and delegates are chosen, and how the rules themselves get changed."
+    },
+    "delegate": {
+      "term": "Delegate",
+      "def": "A member chosen through a state party to vote at the national convention, where officers are elected and the bylaws are changed."
+    },
+    "state-affiliate": {
+      "term": "Affiliate",
+      "def": "A state-level party recognized by the national party. Affiliates hold the ballot lines and send delegates to the national convention."
+    },
+    "sustaining": {
+      "term": "Sustaining Member",
+      "def": "Under this draft, a member whose dues were paid within the last 24 months, or a Life member. Delegate counts use a 12-month count."
+    },
+    "states-seat": {
+      "term": "States Seat",
+      "def": "One of two seats each affiliate holds in the States Chamber, 102 in all. Seat holders serve four-year terms and must meet a service requirement."
+    },
+    "councillor": {
+      "term": "Councillor",
+      "def": "An affiliate's member of the Affiliate Council: its chair, unless its own rules name someone else. Each affiliate has one, and can recall them at will."
+    },
+    "veto-item": {
+      "term": "Veto Item",
+      "def": "An action that stands unless the Affiliate Council vetoes it in time. Silence counts as yes."
+    },
+    "approval-item": {
+      "term": "Approval Item",
+      "def": "An action that takes effect only if the Affiliate Council approves it. Silence counts as no."
+    },
+    "hold": {
+      "term": "The Hold",
+      "def": "A third of all Councillors can pause a veto item for one round. The action then needs two-thirds approval to go ahead."
+    },
+    "of-all": {
+      "term": "Of All",
+      "def": "A share counted against every member of a body, not just those who vote. On the 51-member Council, two-thirds of all is 34, whoever turns up."
+    },
+    "fallback": {
+      "term": "The Fallback",
+      "def": "Where the draft allows it, if the States Chamber does not concur, a two-thirds vote of the Members Chamber stands on its own. It never applies to changing the governing documents."
+    },
+    "ladder": {
+      "term": "The Ladder",
+      "def": "One Chair-Elect elected each convention, who serves two years as Vice-Chair, two as Chair and two as Chair Emeritus."
+    },
+    "champion": {
+      "term": "People's Champion",
+      "def": "An optional state office chosen by a state's sustaining members. The larger the share that backs the Champion, the more national powers the office carries."
+    },
+    "compact": {
+      "term": "Compact",
+      "def": "A written agreement between two or more affiliates for shared work. It binds only those who sign it and gives no seat or vote in any national body."
+    },
+    "parliamentarian": {
+      "term": "Parliamentary Credential",
+      "def": "Regular membership in the National Association of Parliamentarians, or the American Institute of Parliamentarians' CERTIFIED PARLIAMENTARIAN credential."
+    },
+    "ronr": {
+      "term": "Robert's Rules",
+      "def": "Robert's Rules of Order, Newly Revised: the parliamentary authority. Under this draft it fills gaps only, ranking below every written rule."
+    }
+  }
+}

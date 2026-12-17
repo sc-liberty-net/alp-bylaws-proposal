@@ -1,0 +1,152 @@
+<section class="hero" aria-labelledby="hero-title">
+  {{include photo name="we-the-people" mode="ph--hero ph--drift" vars="--ph-pos:40% 45%" sizes="(min-width: 62rem) 66vw, 100vw" load="eager"}}
+  <canvas class="hero__flag" data-flag aria-hidden="true"></canvas>
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <h1 class="hero__title" id="hero-title" data-split>A Constitution For <em>The Party</em> Itself.</h1>
+      <p class="hero__sub" data-reveal data-reveal-delay="380">Limit power over our own party the way we would limit any government: divided among separate bodies, confined to what is written, and answerable to the members and the states.</p>
+      <div class="hero__cta" data-reveal data-reveal-delay="480">
+        <a class="btn btn--accent btn--lg" data-ref="design" data-preview="hover">See The Design{{icon_arrow}}</a>
+        <a class="btn btn--ghost btn--lg" data-ref="text" data-preview="hover">Read The Full Draft</a>
+      </div>
+    </div>
+    <div class="hero__mark" data-parallax aria-hidden="true">{{logo}}</div>
+  </div>
+  <button class="motion-btn" type="button" data-motion-toggle aria-label="Pause Motion" data-tip="Pause Motion">
+    <span class="motion-btn__pause">{{icon_pause}}</span>
+    <span class="motion-btn__play">{{icon_play}}</span>
+  </button>
+</section>
+
+<section class="ticker on-panel" aria-labelledby="ticker-title">
+  <h2 class="visually-hidden" id="ticker-title">What The Draft Builds In</h2>
+  <div class="ticker__viewport" data-marquee>
+    <ul class="ticker__track">
+      <li><a class="ticker__link" data-ref="design#separation" data-backlink="off">{{icon_star}}<span>Separated Powers</span></a></li>
+      <li><a class="ticker__link" data-ref="design#separation" data-backlink="off">{{icon_star}}<span>Written Limits</span></a></li>
+      <li><a class="ticker__link" data-ref="design#convention" data-backlink="off">{{icon_star}}<span>Two Chambers, One Floor</span></a></li>
+      <li><a class="ticker__link" data-ref="design#council" data-backlink="off">{{icon_star}}<span>A Voice For The States</span></a></li>
+      <li><a class="ticker__link" data-ref="design#judicial" data-backlink="off">{{icon_star}}<span>An Independent Court</span></a></li>
+      <li><a class="ticker__link" data-ref="design#separation" data-backlink="off">{{icon_star}}<span>Every Vote On The Record</span></a></li>
+      <li><a class="ticker__link" data-ref="design#rights" data-backlink="off">{{icon_star}}<span>Due Process</span></a></li>
+      <li><a class="ticker__link" data-ref="design#affiliates" data-backlink="off">{{icon_star}}<span>Affiliate Autonomy</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="statement has-ph" id="idea" data-section data-title="The Idea" data-summary="Power over the party should be limited as we would limit any government's.">
+  {{include photo name="capitol" mode="ph--wash ph--drift" vars="--ph-pos:50% 35%;--ph-mask:radial-gradient(60% 75% at 72% 45%,#000 25%,transparent 80%)" sizes="100vw" load="lazy"}}
+  <div class="container statement__grid">
+    <h2 class="statement__label" data-reveal>The Idea</h2>
+    <p class="statement__text" data-read>We ask governments to divide power, write their limits down and answer to the people they serve. Today's Bylaws give the national board control of all the party's affairs between conventions, and let it delegate that authority any way it sees fit. <strong>This draft gives the party the same structure we ask of a government.</strong></p>
+    <p class="statement__note" data-reveal>The wording follows the draft's <a class="xref" data-ref="text#preamble">preamble</a>. Nothing here is adopted: it is a working proposal.</p>
+  </div>
+</section>
+
+<section class="moves" id="bodies" data-section data-title="Four Bodies" data-summary="The Convention makes the law, the cabinet carries it out, the Affiliate Council checks it and the Judicial Committee keeps all three inside the Bylaws.">
+  <div class="container">
+    <div class="moves__head">
+      <h2 class="section-title" data-reveal>Four Bodies, Each With Listed Powers</h2>
+      <p class="section-lede" data-reveal>Each body has only the powers the Bylaws list for it. What is not given to a national body stays with the affiliates and the members in convention.</p>
+    </div>
+    <ol class="bento" data-stagger>
+      <li class="bento__cell bento__cell--a" data-spotlight data-preview-anchor>
+        {{include photo name="parchment" mode="ph--wash" vars="--ph-pos:50% 30%;--ph-o:0.2;--ph-mask:linear-gradient(90deg,transparent 25%,#000 85%)" sizes="(min-width: 48rem) 50vw, 100vw" load="lazy"}}
+        <span class="bento__n" aria-hidden="true">1</span>
+        <h3 class="bento__title"><a class="stretched" data-ref="design#convention" data-preview="off" data-backlink="off">The Convention</a></h3>
+        <p class="bento__text">Makes the party's law. One floor, two tallies: the delegates of the Members Chamber move, and the 102 States seats concur.</p>
+        <span class="bento__go" aria-hidden="true">{{icon_arrow}}</span>
+      </li>
+      <li class="bento__cell bento__cell--b" data-spotlight data-preview-anchor>
+        <span class="bento__n" aria-hidden="true">2</span>
+        <h3 class="bento__title"><a class="stretched" data-ref="design#chair" data-preview="off" data-backlink="off">The Chair &amp; Cabinet</a></h3>
+        <p class="bento__text">Carries the business out. A cabinet of six, led by a Chair who rises through a fixed ladder.</p>
+        <ul class="bento__tags" aria-label="The Cabinet">
+          <li>Chair</li>
+          <li>Vice-Chair</li>
+          <li>Political Director</li>
+          <li>Development Director</li>
+          <li>Secretary</li>
+          <li>Technology Officer</li>
+        </ul>
+        <span class="bento__go" aria-hidden="true">{{icon_arrow}}</span>
+      </li>
+      <li class="bento__cell bento__cell--c on-panel" data-spotlight data-preview-anchor>
+        {{include photo name="quill" mode="ph--duo" vars="--ph-pos:55% 50%;--ph-o:0.4;--ph-mask:linear-gradient(0deg,#000 15%,transparent 80%)" sizes="(min-width: 48rem) 50vw, 100vw" load="lazy"}}
+        <span class="bento__n" aria-hidden="true">3</span>
+        <h3 class="bento__title"><a class="stretched" data-ref="design#council" data-preview="off" data-backlink="off">The Affiliate Council</a></h3>
+        <p class="bento__text">The states' standing body between conventions. It vetoes, approves, confirms and removes, only as the Bylaws list.</p>
+        <p class="bento__figure" aria-hidden="true"><span>51</span></p>
+        <p class="bento__caption">Councillors, one per affiliate, voting on the record.</p>
+        <span class="bento__go" aria-hidden="true">{{icon_arrow}}</span>
+      </li>
+      <li class="bento__cell bento__cell--d" data-spotlight data-preview-anchor>
+        <span class="bento__n" aria-hidden="true">4</span>
+        <h3 class="bento__title"><a class="stretched" data-ref="design#judicial" data-preview="off" data-backlink="off">The Judicial Committee</a></h3>
+        <p class="bento__text">Seven members, at least four of them credentialed parliamentarians. It voids what breaks the Bylaws and sends it back.</p>
+        <span class="bento__art" aria-hidden="true">{{icon_scales}}</span>
+        <span class="bento__go" aria-hidden="true">{{icon_arrow}}</span>
+      </li>
+    </ol>
+    <p class="moves__more" data-reveal><a class="btn btn--ghost" data-ref="design" data-preview="hover">See The Whole Design{{icon_arrow}}</a></p>
+  </div>
+</section>
+
+<section class="trio" id="checks" data-section data-title="How A Check Works" data-summary="Veto items stand unless the Council stops them; approval items need its yes; a third of the Council can call a hold.">
+  <div class="container">
+    <h2 class="section-title" data-reveal>How A Check Works</h2>
+    <ol class="trio__list" data-stagger>
+      <li class="trio__row" data-spotlight data-preview-anchor>
+        <h3 class="trio__word"><a class="stretched" data-ref="design#council" data-preview="off" data-backlink="off"><span class="trio__text">The Veto.</span></a></h3>
+        <p class="trio__line">The budget, big contracts, rules that bind the states, moves of member data and actions against an affiliate stand unless two-thirds of all Councillors veto them within 30 days.</p>
+        <span class="trio__go" aria-hidden="true">{{icon_arrow}}</span>
+      </li>
+      <li class="trio__row" data-spotlight data-preview-anchor>
+        <h3 class="trio__word"><a class="stretched" data-ref="design#council" data-preview="off" data-backlink="off"><span class="trio__text">The Hold.</span></a></h3>
+        <p class="trio__line">A third of all Councillors can pause any of those actions. It then goes ahead only if two-thirds approve.</p>
+        <span class="trio__go" aria-hidden="true">{{icon_arrow}}</span>
+      </li>
+      <li class="trio__row" data-spotlight data-preview-anchor>
+        <h3 class="trio__word"><a class="stretched" data-ref="design#judicial" data-preview="off" data-backlink="off"><span class="trio__text">The Court.</span></a></h3>
+        <p class="trio__line">Any act that breaks a higher document can be brought to the Judicial Committee. The body that acted carries the burden of proof.</p>
+        <span class="trio__go" aria-hidden="true">{{icon_arrow}}</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="proof" id="numbers" data-section data-title="The Numbers" data-summary="About 1,051 in the hall, 102 States seats, 51 Councillors and 7 judges; two-thirds plus a States majority to amend.">
+  <div class="container">
+    <h2 class="section-title" data-reveal>The Numbers</h2>
+    <ul class="figures figures--three" data-stagger>
+      <li class="figure"><p class="figure__num">About 1,051</p><p class="figure__cap">Seats in the hall, the same as the 2024 allocation: about 949 delegates plus 102 States seats.</p></li>
+      <li class="figure"><p class="figure__num">2/3 + Majority</p><p class="figure__cap">To amend the Bylaws: two-thirds of the Members Chamber and a majority of the States Chamber.</p></li>
+      <li class="figure"><p class="figure__num">7/8 + 3/4</p><p class="figure__cap">To amend the Statement of Principles: seven-eighths of all registered delegates, three-quarters of all filled States seats.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="proof" id="measured" data-section data-title="Measured Against Today" data-summary="Every section is marked: carried from today's Bylaws, changed, decided, or still draft wording.">
+  <div class="container">
+    <div class="proof__card" data-spotlight data-reveal>
+      <span class="proof__icon" aria-hidden="true">{{icon_file}}</span>
+      <div class="proof__copy">
+        <h2 class="section-title">Measured Against Today's Bylaws</h2>
+        <p class="section-lede">Every section of the draft says whether it carries over a provision of today's <span data-term="bylaws">Bylaws</span>, changes one, records a settled decision, or is still draft wording awaiting review.</p>
+      </div>
+      <div class="proof__actions">
+        <a class="btn btn--accent" data-ref="text" data-preview="hover">Read The Full Draft{{icon_arrow}}</a>
+        <a class="btn btn--quiet" data-ext="bylaws-2026">Today's Bylaws (PDF){{icon_arrow_up_right}}</a>
+      </div>
+      {{backlinks}}
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="band-title">
+  <div class="container band__inner" data-reveal>
+    <h2 class="band__title" id="band-title">A Working Draft</h2>
+    <p class="band__text">Draft 0.2 settles the design. Some wording is still open, and a lawyer reviews the corporate side before it goes to any convention.</p>
+    <a class="btn btn--accent btn--lg" data-ref="design#open">What's Still Open{{icon_arrow}}</a>
+  </div>
+</section>

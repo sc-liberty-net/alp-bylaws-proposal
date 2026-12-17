@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en" class="no-js" data-page="home">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ALP Bylaws Proposal | Unofficial Proposal</title>
+<meta name="description" content="The proposal in brief: four bodies, each held to written powers, checking one another.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://sc-liberty-net.github.io/alp-bylaws-proposal/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#060e20" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ALP Bylaws Proposal (Unofficial Proposal)">
+<meta property="og:title" content="ALP Bylaws Proposal | Unofficial Proposal">
+<meta property="og:description" content="The proposal in brief: four bodies, each held to written powers, checking one another.">
+<meta property="og:url" content="https://sc-liberty-net.github.io/alp-bylaws-proposal/">
+<meta property="og:image" content="https://sc-liberty-net.github.io/alp-bylaws-proposal/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
+<link rel="preload" href="./assets/fonts/baskervville-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* Runs before first paint: marks JavaScript as present, sets the theme, and arms motion.
+   "anim" hides things that will animate in; if the main script never starts, it is taken
+   back off so nothing stays hidden. */
+(function () {
+  var d = document.documentElement, t = null, m = null;
+  d.classList.remove('no-js');
+  d.classList.add('js');
+  try { t = localStorage.getItem('alp:theme'); m = localStorage.getItem('alp:motion'); } catch (e) {}
+  /* Light by default; dark only when the visitor has chosen it with the theme button. */
+  if (t !== 'light' && t !== 'dark') { t = 'light'; }
+  d.setAttribute('data-theme', t);
+  var calm = m === 'off' || (m !== 'on' && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  if (calm) { d.classList.add('motion-off'); } else { d.classList.add('anim'); }
+  setTimeout(function () { if (!window.ALP_READY) { d.classList.remove('anim'); } }, 2500);
+})();
+</script>
+<link rel="stylesheet" href="./assets/site.css?v=e79d3c2f47">
+<script src="./assets/site.js?v=e79d3c2f47" defer onerror="var c=document.documentElement.classList;c.remove('js','anim');c.add('no-js')"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip To Content</a>
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0"><symbol id="alp-mark" viewBox="34 76 400 512"><path d="M140 580 C148 568 154 556 156 546 C128 538 106 524 90 504 C66 476 50 440 50 396 C50 350 68 312 96 282 C116 262 136 248 158 240 C178 233 200 234 214 239 C222 242 230 245 238 250 C226 256 214 262 207 272 C200 284 200 304 208 320 C212 330 218 336 225 336 C234 336 246 320 258 302 C284 262 308 208 330 164 C344 136 358 114 374 100 C392 120 400 168 388 204 C384 212 378 218 370 220 C384 216 400 208 414 194 C418 236 412 292 392 332 C388 338 382 342 374 344 C388 342 400 336 410 326 C404 384 368 442 318 478 C278 508 222 546 186 558 C170 563 154 570 140 580Z M164 288 C146 290 132 306 130 330 C128 352 136 372 144 388 C150 400 146 414 134 416 C124 418 118 404 114 390 C111 380 109 372 106 364 C100 380 96 400 98 422 C100 454 112 484 132 504 C140 512 148 516 156 516 C154 502 154 488 162 476 C170 464 178 454 180 438 C186 452 192 464 196 470 C204 456 210 438 212 406 C222 426 228 450 224 472 C220 490 210 506 200 516 C216 508 238 486 250 458 C262 432 258 410 244 392 C228 370 200 354 178 340 C160 328 150 316 152 302 C154 294 158 290 164 288Z" fill="#EDB200" fill-rule="evenodd"/></symbol></svg>
+<p id="note-new-tab" hidden>Opens in a new tab.</p>
+
+<div class="ribbon" role="note" aria-label="About This Site">
+  <p class="container ribbon__text"><strong>Unofficial Proposal.</strong> A working draft. Not adopted by, or speaking for, any party.</p>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container site-header__bar">
+    <a class="brand" href="./" aria-label="ALP Bylaws Proposal, Home">
+      <svg class="mark" viewBox="0 0 400 512" aria-hidden="true" focusable="false"><use href="#alp-mark"/></svg>
+      <span class="brand__name" aria-hidden="true">Bylaws Proposal</span>
+    </a>
+    <p class="where" aria-hidden="true"><span class="where__page">Home</span><span class="where__section" data-crumb-current></span></p>
+    <nav class="site-nav" aria-label="Main">
+      <ul><li><a href="./design/">The Design</a></li><li><a href="./text/">The Full Draft</a></li></ul>
+    </nav>
+    <div class="site-header__tools">
+      <button class="trail-btn" type="button" data-trail-toggle aria-haspopup="dialog" aria-controls="trail" data-tip="Where You Are">
+        <svg class="trail-btn__ring" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <circle class="trail-btn__track" cx="18" cy="18" r="15.5"/>
+          <circle class="trail-btn__fill" cx="18" cy="18" r="15.5" pathLength="100" data-route-ring/>
+        </svg>
+        <span class="trail-btn__count" aria-hidden="true"><span data-route-visited>1</span>/3</span>
+        <span class="visually-hidden">Your Route: <span data-route-visited>1</span> Of 3 Pages Visited</span>
+      </button>
+      <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Switch To Dark Theme" data-tip="Switch Theme">
+        <span class="theme-btn__moon"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></svg></span>
+        <span class="theme-btn__sun"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></svg></span>
+      </button>
+      <a class="btn btn--accent btn--sm site-header__donate" href="./text/">Read The Draft</a>
+      <button class="icon-btn site-header__menu" type="button" data-menu-open aria-haspopup="dialog" aria-controls="menu" aria-label="Open Menu"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128ZM40,76H216a12,12,0,0,0,0-24H40a12,12,0,0,0,0,24ZM216,180H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Z"/></svg></button>
+    </div>
+  </div>
+  <div class="progress" aria-hidden="true"><div class="progress__bar" data-progress></div></div>
+</header>
+
+<nav class="rail" aria-label="On This Page" data-rail><ol><li><a href="#idea" data-rail-link><span class="rail__tick" aria-hidden="true"></span><span class="rail__label">The Idea</span></a></li><li><a href="#bodies" data-rail-link><span class="rail__tick" aria-hidden="true"></span><span class="rail__label">Four Bodies</span></a></li><li><a href="#checks" data-rail-link><span class="rail__tick" aria-hidden="true"></span><span class="rail__label">How A Check Works</span></a></li><li><a href="#numbers" data-rail-link><span class="rail__tick" aria-hidden="true"></span><span class="rail__label">The Numbers</span></a></li><li><a href="#measured" data-rail-link><span class="rail__tick" aria-hidden="true"></span><span class="rail__label">Measured Against Today</span></a></li></ol></nav>
+
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="hero-title">
+  <span class="ph ph--hero ph--drift" aria-hidden="true" style="--ph-pos:40% 45%"><img class="ph__img" src="./assets/photos/we-the-people-800.webp" srcset="./assets/photos/we-the-people-800.webp 800w, ./assets/photos/we-the-people-1600.webp 1600w" sizes="(min-width: 62rem) 66vw, 100vw" alt="" loading="eager" decoding="async"></span>
+  <canvas class="hero__flag" data-flag aria-hidden="true"></canvas>
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <h1 class="hero__title" id="hero-title" data-split>A Constitution For <em>The Party</em> Itself.</h1>
+      <p class="hero__sub" data-reveal data-reveal-delay="380">Limit power over our own party the way we would limit any government: divided among separate bodies, confined to what is written, and answerable to the members and the states.</p>
+      <div class="hero__cta" data-reveal data-reveal-delay="480">
+        <a class="btn btn--accent btn--lg" href="./design/" data-ref="design" data-preview="hover">See The Design<svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a>
+        <a class="btn btn--ghost btn--lg" href="./text/" data-ref="text" data-preview="hover">Read The Full Draft</a>
+      </div>
+    </div>
+    <div class="hero__mark" data-parallax aria-hidden="true"><svg class="mark" viewBox="0 0 400 512" aria-hidden="true" focusable="false"><use href="#alp-mark"/></svg></div>
+  </div>
+  <button class="motion-btn" type="button" data-motion-toggle aria-label="Pause Motion" data-tip="Pause Motion">
+    <span class="motion-btn__pause"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,48V208a16,16,0,0,1-16,16H160a16,16,0,0,1-16-16V48a16,16,0,0,1,16-16h40A16,16,0,0,1,216,48ZM96,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V48A16,16,0,0,0,96,32Z"/></svg></span>
+    <span class="motion-btn__play"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></span>
+  </button>
+</section>
+
+<section class="ticker on-panel" aria-labelledby="ticker-title">
+  <h2 class="visually-hidden" id="ticker-title">What The Draft Builds In</h2>
+  <div class="ticker__viewport" data-marquee>
+    <ul class="ticker__track">
+      <li><a class="ticker__link" href="./design/#separation" data-ref="design#separation" data-backlink="off"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><span>Separated Powers</span></a></li>
+      <li><a class="ticker__link" href="./design/#separation" data-ref="design#separation" data-backlink="off"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><span>Written Limits</span></a></li>
+      <li><a class="ticker__link" href="./design/#convention" data-ref="design#convention" data-backlink="off"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><span>Two Chambers, One Floor</span></a></li>
+      <li><a class="ticker__link" href="./design/#council" data-ref="design#council" data-backlink="off"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><span>A Voice For The States</span></a></li>
+      <li><a class="ticker__link" href="./design/#judicial" data-ref="design#judicial" data-backlink="off"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><span>An Independent Court</span></a></li>
+      <li><a class="ticker__link" href="./design/#separation" data-ref="design#separation" data-backlink="off"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><span>Every Vote On The Record</span></a></li>
+      <li><a class="ticker__link" href="./design/#rights" data-ref="design#rights" data-backlink="off"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><span>Due Process</span></a></li>
+      <li><a class="ticker__link" href="./design/#affiliates" data-ref="design#affiliates" data-backlink="off"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z"/></svg><span>Affiliate Autonomy</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="statement has-ph" id="idea" data-section data-title="The Idea" data-summary="Power over the party should be limited as we would limit any government's.">
+  <span class="ph ph--wash ph--drift" aria-hidden="true" style="--ph-pos:50% 35%;--ph-mask:radial-gradient(60% 75% at 72% 45%,#000 25%,transparent 80%)"><img class="ph__img" src="./assets/photos/capitol-800.webp" srcset="./assets/photos/capitol-800.webp 800w, ./assets/photos/capitol-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async"></span>
+  <div class="container statement__grid">
+    <h2 class="statement__label" data-reveal>The Idea</h2>
+    <p class="statement__text" data-read>We ask governments to divide power, write their limits down and answer to the people they serve. Today's Bylaws give the national board control of all the party's affairs between conventions, and let it delegate that authority any way it sees fit. <strong>This draft gives the party the same structure we ask of a government.</strong></p>
+    <p class="statement__note" data-reveal>The wording follows the draft's <a class="xref" href="./text/#preamble" data-ref="text#preamble">preamble</a>. Nothing here is adopted: it is a working proposal.</p>
+  </div>
+</section>
+
+<section class="moves" id="bodies" data-section data-title="Four Bodies" data-summary="The Convention makes the law, the cabinet carries it out, the Affiliate Council checks it and the Judicial Committee keeps all three inside the Bylaws.">
+  <div class="container">
+    <div class="moves__head">
+      <h2 class="section-title" data-reveal>Four Bodies, Each With Listed Powers</h2>
+      <p class="section-lede" data-reveal>Each body has only the powers the Bylaws list for it. What is not given to a national body stays with the affiliates and the members in convention.</p>
+    </div>
+    <ol class="bento" data-stagger>
+      <li class="bento__cell bento__cell--a" data-spotlight data-preview-anchor>
+        <span class="ph ph--wash" aria-hidden="true" style="--ph-pos:50% 30%;--ph-o:0.2;--ph-mask:linear-gradient(90deg,transparent 25%,#000 85%)"><img class="ph__img" src="./assets/photos/parchment-800.webp" srcset="./assets/photos/parchment-800.webp 800w, ./assets/photos/parchment-1600.webp 1600w" sizes="(min-width: 48rem) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span>
+        <span class="bento__n" aria-hidden="true">1</span>
+        <h3 class="bento__title"><a class="stretched" href="./design/#convention" data-ref="design#convention" data-preview="off" data-backlink="off">The Convention</a></h3>
+        <p class="bento__text">Makes the party's law. One floor, two tallies: the delegates of the Members Chamber move, and the 102 States seats concur.</p>
+        <span class="bento__go" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span>
+      </li>
+      <li class="bento__cell bento__cell--b" data-spotlight data-preview-anchor>
+        <span class="bento__n" aria-hidden="true">2</span>
+        <h3 class="bento__title"><a class="stretched" href="./design/#chair" data-ref="design#chair" data-preview="off" data-backlink="off">The Chair &amp; Cabinet</a></h3>
+        <p class="bento__text">Carries the business out. A cabinet of six, led by a Chair who rises through a fixed ladder.</p>
+        <ul class="bento__tags" aria-label="The Cabinet">
+          <li>Chair</li>
+          <li>Vice-Chair</li>
+          <li>Political Director</li>
+          <li>Development Director</li>
+          <li>Secretary</li>
+          <li>Technology Officer</li>
+        </ul>
+        <span class="bento__go" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span>
+      </li>
+      <li class="bento__cell bento__cell--c on-panel" data-spotlight data-preview-anchor>
+        <span class="ph ph--duo" aria-hidden="true" style="--ph-pos:55% 50%;--ph-o:0.4;--ph-mask:linear-gradient(0deg,#000 15%,transparent 80%)"><img class="ph__img" src="./assets/photos/quill-800.webp" srcset="./assets/photos/quill-800.webp 800w, ./assets/photos/quill-1600.webp 1600w" sizes="(min-width: 48rem) 50vw, 100vw" alt="" loading="lazy" decoding="async"></span>
+        <span class="bento__n" aria-hidden="true">3</span>
+        <h3 class="bento__title"><a class="stretched" href="./design/#council" data-ref="design#council" data-preview="off" data-backlink="off">The Affiliate Council</a></h3>
+        <p class="bento__text">The states' standing body between conventions. It vetoes, approves, confirms and removes, only as the Bylaws list.</p>
+        <p class="bento__figure" aria-hidden="true"><span>51</span></p>
+        <p class="bento__caption">Councillors, one per affiliate, voting on the record.</p>
+        <span class="bento__go" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span>
+      </li>
+      <li class="bento__cell bento__cell--d" data-spotlight data-preview-anchor>
+        <span class="bento__n" aria-hidden="true">4</span>
+        <h3 class="bento__title"><a class="stretched" href="./design/#judicial" data-ref="design#judicial" data-preview="off" data-backlink="off">The Judicial Committee</a></h3>
+        <p class="bento__text">Seven members, at least four of them credentialed parliamentarians. It voids what breaks the Bylaws and sends it back.</p>
+        <span class="bento__art" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M239.43,133l-32-80h0a8,8,0,0,0-9.16-4.84L136,62V40a8,8,0,0,0-16,0V65.58L54.26,80.19A8,8,0,0,0,48.57,85h0v.06L16.57,165a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32a7.92,7.92,0,0,0-.57-3L66.92,93.77,120,82V208H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16H136V78.42L187,67.1,160.57,133a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32A7.92,7.92,0,0,0,239.43,133ZM56,184c-7.53,0-22.76-3.61-23.93-14.64L56,109.54l23.93,59.82C78.76,180.39,63.53,184,56,184Zm144-32c-7.53,0-22.76-3.61-23.93-14.64L200,77.54l23.93,59.82C222.76,148.39,207.53,152,200,152Z"/></svg></span>
+        <span class="bento__go" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span>
+      </li>
+    </ol>
+    <p class="moves__more" data-reveal><a class="btn btn--ghost" href="./design/" data-ref="design" data-preview="hover">See The Whole Design<svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a></p>
+  </div>
+</section>
+
+<section class="trio" id="checks" data-section data-title="How A Check Works" data-summary="Veto items stand unless the Council stops them; approval items need its yes; a third of the Council can call a hold.">
+  <div class="container">
+    <h2 class="section-title" data-reveal>How A Check Works</h2>
+    <ol class="trio__list" data-stagger>
+      <li class="trio__row" data-spotlight data-preview-anchor>
+        <h3 class="trio__word"><a class="stretched" href="./design/#council" data-ref="design#council" data-preview="off" data-backlink="off"><span class="trio__text">The Veto.</span></a></h3>
+        <p class="trio__line">The budget, big contracts, rules that bind the states, moves of member data and actions against an affiliate stand unless two-thirds of all Councillors veto them within 30 days.</p>
+        <span class="trio__go" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span>
+      </li>
+      <li class="trio__row" data-spotlight data-preview-anchor>
+        <h3 class="trio__word"><a class="stretched" href="./design/#council" data-ref="design#council" data-preview="off" data-backlink="off"><span class="trio__text">The Hold.</span></a></h3>
+        <p class="trio__line">A third of all Councillors can pause any of those actions. It then goes ahead only if two-thirds approve.</p>
+        <span class="trio__go" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span>
+      </li>
+      <li class="trio__row" data-spotlight data-preview-anchor>
+        <h3 class="trio__word"><a class="stretched" href="./design/#judicial" data-ref="design#judicial" data-preview="off" data-backlink="off"><span class="trio__text">The Court.</span></a></h3>
+        <p class="trio__line">Any act that breaks a higher document can be brought to the Judicial Committee. The body that acted carries the burden of proof.</p>
+        <span class="trio__go" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="proof" id="numbers" data-section data-title="The Numbers" data-summary="About 1,051 in the hall, 102 States seats, 51 Councillors and 7 judges; two-thirds plus a States majority to amend.">
+  <div class="container">
+    <h2 class="section-title" data-reveal>The Numbers</h2>
+    <ul class="figures figures--three" data-stagger>
+      <li class="figure"><p class="figure__num">About 1,051</p><p class="figure__cap">Seats in the hall, the same as the 2024 allocation: about 949 delegates plus 102 States seats.</p></li>
+      <li class="figure"><p class="figure__num">2/3 + Majority</p><p class="figure__cap">To amend the Bylaws: two-thirds of the Members Chamber and a majority of the States Chamber.</p></li>
+      <li class="figure"><p class="figure__num">7/8 + 3/4</p><p class="figure__cap">To amend the Statement of Principles: seven-eighths of all registered delegates, three-quarters of all filled States seats.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="proof" id="measured" data-section data-title="Measured Against Today" data-summary="Every section is marked: carried from today's Bylaws, changed, decided, or still draft wording.">
+  <div class="container">
+    <div class="proof__card" data-spotlight data-reveal>
+      <span class="proof__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z"/></svg></span>
+      <div class="proof__copy">
+        <h2 class="section-title">Measured Against Today's Bylaws</h2>
+        <p class="section-lede">Every section of the draft says whether it carries over a provision of today's <span class="term-wrap"><button type="button" class="term" data-term="bylaws" data-titlecase="off">Bylaws</button>,</span> changes one, records a settled decision, or is still draft wording awaiting review.</p>
+      </div>
+      <div class="proof__actions">
+        <a class="btn btn--accent" href="./text/" data-ref="text" data-preview="hover">Read The Full Draft<svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a>
+        <a class="btn btn--quiet" href="https://lp.org/wp-content/uploads/2026-Indexed-LP-Bylaws-and-Convention-Rules-w-2026-JC-Rules-1.pdf" target="_blank" rel="noopener" aria-describedby="note-new-tab" data-ext="bylaws-2026">Today's Bylaws (PDF)<svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="band-title">
+  <div class="container band__inner" data-reveal>
+    <h2 class="band__title" id="band-title">A Working Draft</h2>
+    <p class="band__text">Draft 0.2 settles the design. Some wording is still open, and a lawyer reviews the corporate side before it goes to any convention.</p>
+    <a class="btn btn--accent btn--lg" href="./design/#open" data-ref="design#open">What's Still Open<svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></a>
+  </div>
+</section>
+
+<section class="route" aria-labelledby="route-title" data-route><div class="container route__grid"><div class="route__head"><h2 class="route__title" id="route-title">Your Route Through The Site</h2><p class="route__count"><span data-route-visited>1</span> Of 3 Pages Visited</p></div><ol class="route__track" style="--stops:3;--here:0"><li class="route__stop is-current" data-route-stop="home"><a href="./" data-ref="home" data-backlink="off" aria-current="page"><span class="route__dot" aria-hidden="true"></span><span class="route__name">Home</span><span class="route__state" data-route-state>You Are Here</span></a></li><li class="route__stop is-after" data-route-stop="design"><a href="./design/" data-ref="design" data-backlink="off"><span class="route__dot" aria-hidden="true"></span><span class="route__name">The Design</span><span class="route__state" data-route-state></span></a></li><li class="route__stop is-after" data-route-stop="text"><a href="./text/" data-ref="text" data-backlink="off"><span class="route__dot" aria-hidden="true"></span><span class="route__name">Full Draft</span><span class="route__state" data-route-state></span></a></li></ol><a class="route__next" href="./design/" data-preview="off"><span class="route__next-label">Next Stop</span><span class="route__next-title">The Design</span><span class="route__next-sum">Each article of the draft in plain words: who holds what power, and what checks it.</span><span class="route__next-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></svg></span></a></div></section>
+</main>
+
+<footer class="site-footer on-panel">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--lg" href="./" aria-label="ALP Bylaws Proposal, Home">
+        <svg class="mark" viewBox="0 0 400 512" aria-hidden="true" focusable="false"><use href="#alp-mark"/></svg>
+        <span class="brand__name" aria-hidden="true">Bylaws Proposal</span>
+      </a>
+      <p class="site-footer__tag">Limits on our own power.</p>
+    </div>
+    <nav class="site-footer__col" aria-labelledby="footer-site">
+      <h2 class="site-footer__h" id="footer-site">The Site</h2>
+      <ul class="site-footer__links"><li><a href="./">Home</a></li><li><a href="./design/">The Design</a></li><li><a href="./text/">The Full Draft</a></li></ul>
+    </nav>
+    <div class="site-footer__col">
+      <h2 class="site-footer__h">The Source</h2>
+      <p>Measured against the Libertarian Party's current <a href="https://lp.org/wp-content/uploads/2026-Indexed-LP-Bylaws-and-Convention-Rules-w-2026-JC-Rules-1.pdf" target="_blank" rel="noopener" aria-describedby="note-new-tab" data-ext="bylaws-2026">Bylaws &amp; Convention Rules</a>.</p>
+      <p><a class="btn btn--accent btn--sm" href="./text/">Read The Draft</a></p>
+    </div>
+    <div class="site-footer__col site-footer__concept">
+      <h2 class="site-footer__h">About This Proposal</h2>
+      <p>An unofficial working draft, published for discussion. Nothing here is adopted, and no party or caucus has endorsed it. It collects no data and tracks nothing.</p>
+    </div>
+  </div>
+  <div class="container site-footer__legal">
+    <p>Design after the <a href="https://sc-liberty-net.github.io/alp-redux/" target="_blank" rel="noopener" aria-describedby="note-new-tab" data-ext="alp-redux">ALP Redux</a> concept.</p>
+    <p>Type: Baskervville and Archivo, SIL Open Font License. Icons: Phosphor, MIT License.</p>
+    <p>Photos: Adobe Stock.</p>
+    <p class="site-footer__motion"><button class="text-btn" type="button" data-motion-toggle><span class="motion-btn__pause"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M216,48V208a16,16,0,0,1-16,16H160a16,16,0,0,1-16-16V48a16,16,0,0,1,16-16h40A16,16,0,0,1,216,48ZM96,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V48A16,16,0,0,0,96,32Z"/></svg></span><span class="motion-btn__play"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"/></svg></span><span data-motion-label>Pause Motion</span></button></p>
+  </div>
+</footer>
+
+<dialog class="trail" id="trail" data-trail aria-labelledby="trail-title"><div class="trail__panel"><header class="trail__head"><h2 class="trail__title" id="trail-title">Where You Are</h2><button class="icon-btn" type="button" data-trail-close aria-label="Close"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></svg></button></header><div class="trail__group"><h3 class="trail__h">Your Route <span class="trail__count"><span data-route-visited>1</span>/3</span></h3><ol class="trail__route"><li class="trail__stop is-current" data-route-stop="home"><a href="./" data-ref="home" data-backlink="off" data-preview="off" aria-current="page"><span class="trail__dot" aria-hidden="true"></span><span class="trail__name">Home</span><span class="trail__state" data-route-state>You Are Here</span></a></li><li class="trail__stop is-after" data-route-stop="design"><a href="./design/" data-ref="design" data-backlink="off" data-preview="off"><span class="trail__dot" aria-hidden="true"></span><span class="trail__name">The Design</span><span class="trail__state" data-route-state></span></a></li><li class="trail__stop is-after" data-route-stop="text"><a href="./text/" data-ref="text" data-backlink="off" data-preview="off"><span class="trail__dot" aria-hidden="true"></span><span class="trail__name">Full Draft</span><span class="trail__state" data-route-state></span></a></li></ol></div><div class="trail__group"><h3 class="trail__h">On This Page</h3><ol class="trail__sections" data-rail><li><a href="#idea" data-rail-link><span class="trail__tick" aria-hidden="true"></span><span class="trail__label">The Idea</span></a></li><li><a href="#bodies" data-rail-link><span class="trail__tick" aria-hidden="true"></span><span class="trail__label">Four Bodies</span></a></li><li><a href="#checks" data-rail-link><span class="trail__tick" aria-hidden="true"></span><span class="trail__label">How A Check Works</span></a></li><li><a href="#numbers" data-rail-link><span class="trail__tick" aria-hidden="true"></span><span class="trail__label">The Numbers</span></a></li><li><a href="#measured" data-rail-link><span class="trail__tick" aria-hidden="true"></span><span class="trail__label">Measured Against Today</span></a></li></ol></div><button class="trail__reset" type="button" data-route-reset>Clear Visited Pages</button></div></dialog>
+
+<dialog class="menu" id="menu" data-menu aria-labelledby="menu-title">
+  <div class="menu__panel">
+    <header class="menu__head">
+      <h2 class="menu__title" id="menu-title">Menu</h2>
+      <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Switch To Dark Theme">
+        <span class="theme-btn__moon"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></svg></span>
+        <span class="theme-btn__sun"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></svg></span>
+      </button>
+      <button class="icon-btn" type="button" data-menu-close aria-label="Close Menu"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></svg></button>
+    </header>
+    <nav aria-label="All Pages">
+      <ul class="menu__list"><li><a href="./" aria-current="page"><span class="menu__label">Home</span><span class="menu__sum">The proposal in brief: four bodies, each held to written powers, checking one another.</span></a></li><li><a href="./design/"><span class="menu__label">The Design</span><span class="menu__sum">Each article of the draft in plain words: who holds what power, and what checks it.</span></a></li><li><a href="./text/"><span class="menu__label">The Full Draft</span><span class="menu__sum">The complete draft text, section by section, marked to show what it carries over, changes or still leaves open.</span></a></li></ul>
+    </nav>
+    <div class="menu__actions">
+      <a class="btn btn--accent" href="./text/" data-menu-dismiss>Read The Draft</a>
+      <a class="btn btn--ghost" href="https://lp.org/wp-content/uploads/2026-Indexed-LP-Bylaws-and-Convention-Rules-w-2026-JC-Rules-1.pdf" target="_blank" rel="noopener" aria-describedby="note-new-tab" data-ext="bylaws-2026" data-preview="off">Today's Bylaws <svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z"/></svg></a>
+    </div>
+  </div>
+</dialog>
+
+<button class="pill" type="button" data-pill data-trail-toggle aria-haspopup="dialog" aria-controls="trail" hidden>
+  <span class="pill__dot" aria-hidden="true"></span>
+  <span class="pill__text">
+    <span class="pill__page">Home</span>
+    <span class="pill__section" data-pill-section></span>
+  </span>
+  <span class="pill__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M80,64a8,8,0,0,1,8-8H216a8,8,0,0,1,0,16H88A8,8,0,0,1,80,64Zm136,56H88a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Zm0,64H88a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16ZM44,52A12,12,0,1,0,56,64,12,12,0,0,0,44,52Zm0,64a12,12,0,1,0,12,12A12,12,0,0,0,44,116Zm0,64a12,12,0,1,0,12,12A12,12,0,0,0,44,180Z"/></svg></span>
+  <span class="visually-hidden">Open Your Route &amp; This Page's Sections</span>
+</button>
+</body>
+</html>

@@ -1,0 +1,117 @@
+/* The full-draft page and the proposal's own pieces: section chips, the vote table, notes,
+   and two small variants of shared lists. Tokens only; chips are fully round, boxes 22px. */
+
+.dmarks { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.35rem 0 0.75rem; padding: 0; list-style: none; }
+.dlist .dmarks { display: inline-flex; margin: 0 0.35rem 0 0; vertical-align: 0.1em; }
+.dmark {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.65rem;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-pill);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  color: var(--ink-2);
+  background: var(--surface-2);
+  white-space: nowrap;
+}
+.dmark--changed { border-color: var(--brand); color: var(--brand); background: transparent; }
+.dmark--decided { border-color: transparent; color: var(--accent-text); background: var(--accent-soft); }
+.dmark--draft { border-style: dashed; border-color: var(--ink-3); color: var(--ink-2); background: transparent; }
+
+.dmarks--key {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: 0.55rem 0.9rem;
+  max-width: 40rem;
+  margin-top: 1.75rem;
+}
+.dmark-key__t { font-size: 0.92rem; color: var(--ink-2); }
+@media (max-width: 30rem) {
+  .dmarks--key { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+  .dmarks--key .dmark { justify-self: start; margin-top: 0.5rem; }
+}
+
+.dsec__body { margin-top: 0.5rem; }
+.dsec__body > p,
+.dsec__body .dlist { max-width: 42rem; color: var(--ink-2); }
+.dsec__body > p { margin-block: 0.6rem 1rem; }
+.dsec__h {
+  margin: 2rem 0 0;
+  font-size: var(--step-1);
+  line-height: 1.25;
+  scroll-margin-top: calc(var(--header-h) + 1.5rem);
+}
+.dsec__body > .dsec__h:first-child { margin-top: 0.5rem; }
+.dsec__n { margin-right: 0.4rem; color: var(--accent-text); font-variant-numeric: lining-nums; }
+
+.dlist { margin: 0.6rem 0 1.1rem; padding-left: 1.4rem; }
+.dlist li { margin-block: 0.45rem; padding-left: 0.25rem; }
+.dlist li::marker { color: var(--ink-3); font-variant-numeric: lining-nums; }
+.dlist--alpha { padding-left: 0; list-style: none; }
+.dlist--alpha li { padding-left: 0; }
+
+.sref { font-variant-numeric: lining-nums; white-space: nowrap; }
+
+.dnote {
+  display: inline;
+  padding: 0.05em 0.4em;
+  border-radius: 6px;
+  font-size: 0.92em;
+  color: var(--ink-3);
+  background: var(--surface-2);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.dnote-box {
+  max-width: 42rem;
+  margin: 0.5rem 0 1.5rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--line-2);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--r-card);
+  color: var(--ink-2);
+  background: var(--surface);
+}
+
+.dtable {
+  max-width: 100%;
+  margin: 0.75rem 0 1.25rem;
+  overflow-x: auto;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-card);
+  background: var(--surface);
+}
+.dtable:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.dtable table { width: 100%; min-width: 32rem; border-collapse: collapse; font-size: 0.95rem; }
+.dtable th,
+.dtable td { padding: 0.6rem 0.9rem; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.dtable thead th {
+  border-top: 0;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  background: var(--surface-2);
+}
+.dtable tbody th { font-weight: 560; color: var(--ink); }
+.dtable td { color: var(--ink-2); }
+
+/* The ladder has four rungs, and the Chair is the one to dmark. */
+@media (min-width: 48rem) { .cycle--ladder { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.cycle--ladder li:nth-child(4) { background: transparent; border-color: var(--line-2); }
+.cycle--ladder li:last-child { border-style: dashed; color: var(--ink-2); }
+.cycle--ladder li:nth-child(3) { background: var(--accent-soft); border-color: transparent; }
+
+/* Six steps sit three to a column. */
+@media (min-width: 40rem) { .priorities--six { grid-template-rows: repeat(3, auto); } }
+
+@media print {
+  .dmark, .dnote, .dtable { background: none; }
+}
