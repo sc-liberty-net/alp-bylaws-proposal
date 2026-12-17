@@ -111,16 +111,6 @@
 /* Six steps sit three to a column. */
 @media (min-width: 40rem) { .priorities--six { grid-template-rows: repeat(3, auto); } }
 
-/* The full draft's header photo keeps to the empty space on the right, every edge faded. */
-.page-head > .ph--side {
-  left: auto;
-  width: min(46%, 50rem);
-  --ph-mask: radial-gradient(closest-side at 55% 50%, #000 80%, transparent 100%);
-}
-@media (max-width: 61.99rem) {
-  .page-head > .ph--side { display: none; }
-}
-
 @media print {
   .dmark, .dnote, .dtable { background: none; }
 }
