@@ -197,7 +197,7 @@ def main():
 
     parts = [
         '<header class="page-head page-head--paper has-ph">',
-        '  {{include photo name="quill" mode="ph--wash" vars="--ph-o:0.28;--ph-mask:linear-gradient(0deg,transparent,#000 40%)" sizes="100vw" load="lazy"}}',
+        '  {{include photo name="quill" mode="ph--wash ph--side" vars="--ph-pos:70% 50%;--ph-o:0.14" sizes="(min-width: 62rem) 45vw, 100vw" load="lazy"}}',
         '  <div class="container">',
         '    {{crumbs}}',
         '    <h1 class="page-title" data-split>Constitutional Draft 0.2</h1>',
