@@ -115,7 +115,7 @@
 .page-head > .ph--side {
   left: auto;
   width: min(46%, 50rem);
-  --ph-mask: radial-gradient(closest-side at 55% 50%, #000 35%, transparent 100%);
+  --ph-mask: radial-gradient(closest-side at 55% 50%, #000 80%, transparent 100%);
 }
 @media (max-width: 61.99rem) {
   .page-head > .ph--side { display: none; }
