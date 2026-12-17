@@ -2191,11 +2191,10 @@ html.anim .ticker__viewport > [aria-hidden="true"] { display: flex; }
   max-width: 42rem;
   margin: 0.5rem 0 1.5rem;
   padding: 1rem 1.2rem;
-  border: 1px solid var(--line-2);
-  border-left: 4px solid var(--accent);
+  border: 1px solid transparent;
   border-radius: var(--r-card);
   color: var(--ink-2);
-  background: var(--surface);
+  background: var(--accent-soft);
 }
 
 .dtable {
