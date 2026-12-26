@@ -1,5 +1,8 @@
 # ALP Bylaws Proposal
 
+**Moved (2026-12-25):** this proposal is now the Bylaws section of ALP Redux, <https://sc-liberty-net.github.io/alp-redux/bylaws/>.
+The pages in `docs/` only forward visitors there. The source below is kept for the record; the live copy is built from the ALP Redux repo.
+
 An unofficial working draft: the Libertarian Party's Bylaws rewritten on a separated-powers model.
 Nothing here is adopted by, or speaks for, any party.
 
